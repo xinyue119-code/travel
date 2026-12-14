@@ -10,6 +10,6 @@ window.FIREBASE_CONFIG = {
 // 能看能改的两个人。name 是对方手机上看到的名字（自己看自己永远是「我」）。
 // id 会存进账目里，定了就不要改；名字随时可以改。
 window.MEMBERS = [
-  { id: "xy", email: "yangxinyue119@gmail.com", name: "对方" },
+  { id: "xy", email: "yangxinyue119@gmail.com", name: "小刺猬" },
   { id: "mz", email: "zhangluxin08@gmail.com", name: "咪崽" }
 ];
